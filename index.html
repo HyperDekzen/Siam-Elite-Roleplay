@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIAM ELITE - สังคมคุณภาพที่คุณเลือกเองได้</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #070707;
+            --bg-card: #111111;
+            --accent-gold: #e5c07b;
+            --text-white: #ffffff;
+            --text-dim: #999999;
+            --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { background-color: var(--bg-dark); color: var(--text-white); font-family: 'Kanit', sans-serif; overflow-x: hidden; scroll-behavior: smooth; }
+
+        /* Navbar */
+        nav {
+            position: fixed; top: 0; width: 100%; padding: 25px 5%;
+            display: flex; justify-content: space-between; align-items: center;
+            z-index: 1000; background: linear-gradient(to bottom, rgba(0,0,0,0.9), transparent);
+            backdrop-filter: blur(5px);
+        }
+        .logo { font-size: 1.5rem; font-weight: 600; letter-spacing: 2px; color: var(--accent-gold); text-decoration: none; }
+        .nav-links a { color: #fff; text-decoration: none; margin-left: 25px; font-size: 0.9rem; font-weight: 300; opacity: 0.8; transition: 0.3s; }
+        .nav-links a:hover, .nav-links a.active { opacity: 1; color: var(--accent-gold); }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.8)), url('25661003-20231004015922_1.jpg');
+            background-size: cover; background-position: center; background-attachment: fixed;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+        }
+        .hero h1 { font-size: clamp(3rem, 10vw, 6rem); font-weight: 600; line-height: 1.1; margin-bottom: 20px; text-shadow: 0 5px 15px rgba(0,0,0,0.5); }
+        .hero p { font-size: 1.2rem; font-weight: 300; color: var(--accent-gold); letter-spacing: 5px; text-transform: uppercase; }
+
+        /* Quote Section */
+        .quote-container { padding: 80px 10%; text-align: center; background: #0c0c0c; }
+        .quote-text { font-size: 2rem; font-style: italic; font-weight: 300; color: var(--accent-gold); position: relative; display: inline-block; }
+        .quote-text::before, .quote-text::after { content: '"'; font-size: 4rem; opacity: 0.3; position: absolute; }
+        .quote-text::before { left: -40px; top: -20px; }
+        .quote-text::after { right: -40px; bottom: -40px; }
+
+        /* Dream Content */
+        .dream-content { padding: 80px 10%; text-align: center; max-width: 1100px; margin: 0 auto; }
+        .dream-content h2 { font-size: 3.2rem; margin-bottom: 30px; font-weight: 500; }
+        .dream-content p { font-size: 1.3rem; font-weight: 200; color: var(--text-dim); line-height: 1.8; }
+
+        /* City Information Section (New!) */
+        .city-info-section { padding: 100px 15%; background: #080808; border-top: 1px solid #1a1a1a; border-bottom: 1px solid #1a1a1a; }
+        .city-info-section h2 { color: var(--accent-gold); font-size: 2.8rem; text-align: center; margin-bottom: 50px; font-weight: 500; letter-spacing: 3px; }
+        .lore-box { max-width: 900px; margin: 0 auto; line-height: 2; color: var(--text-dim); font-weight: 200; font-size: 1.1rem; }
+        .lore-box p { margin-bottom: 25px; }
+        .lore-highlight { color: var(--text-white); font-weight: 400; }
+        .lore-gold { color: var(--accent-gold); font-style: italic; font-weight: 400; }
+
+        /* Citizen Extra Section */
+        .citizen-extra { padding: 80px 5%; display: grid; grid-template-columns: 1fr 1fr; gap: 30px; background: #0a0a0a; }
+        .extra-img-box { position: relative; border-radius: 15px; overflow: hidden; height: 400px; }
+        .extra-img-box img { width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: 0.5s; }
+        .extra-img-box:hover img { opacity: 1; transform: scale(1.05); }
+
+        /* Pathway Section */
+        .pathway-section { 
+            padding: 100px 5%; 
+            background: linear-gradient(rgba(7,7,7,0.92), rgba(7,7,7,0.92)), url('20230607203505_1.jpg');
+            background-size: cover; background-position: center; background-attachment: fixed;
+        }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; }
+        .card { background: rgba(17, 17, 17, 0.85); border-radius: 15px; overflow: hidden; border: 1px solid #1a1a1a; transition: var(--transition); backdrop-filter: blur(10px); }
+        .card:hover { transform: translateY(-10px); border-color: var(--accent-gold); box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+        .card-media { height: 280px; overflow: hidden; background: #000; position: relative; }
+        .card-media img, .card-media video { width: 100%; height: 100%; object-fit: cover; transition: 0.6s; }
+        .card-body { padding: 40px; }
+        .card-body h3 { font-size: 1.8rem; margin-bottom: 15px; color: var(--accent-gold); font-weight: 500; }
+        .card-body p { font-size: 1rem; font-weight: 200; color: var(--text-dim); margin-bottom: 25px; line-height: 1.6; }
+        .tag-list { list-style: none; }
+        .tag-list li { margin-bottom: 12px; font-size: 0.95rem; font-weight: 300; display: flex; align-items: center; }
+        .tag-list li::before { content: "›"; color: var(--accent-gold); margin-right: 12px; font-weight: bold; font-size: 1.5rem; }
+
+        /* Final CTA */
+        .final-cta { padding: 120px 5%; text-align: center; background: linear-gradient(rgba(10,10,10,0.9), rgba(10,10,10,0.9)), url('scree3shot.jpg'); background-size: cover; background-position: center; }
+        .btn-join { display: inline-block; padding: 20px 60px; background: var(--accent-gold); color: #000; text-decoration: none; border-radius: 50px; font-weight: 600; transition: 0.3s; }
+        .btn-join:hover { transform: scale(1.05); box-shadow: 0 0 30px rgba(229,192,123,0.4); }
+
+        footer { padding: 40px; text-align: center; color: #444; font-size: 0.8rem; border-top: 1px solid #111; }
+    </style>
+</head>
+<body>
+
+    <nav>
+            <a href="index.html" class="logo">SIAM ELITE</a>
+            <div class="nav-links">
+            <a href="index.html">หน้าหลัก</a>
+            <a href="journey.html">การเดินทาง</a>
+            <a href="staff.html">ทีมงาน</a>
+            <a href="https://discord.gg/HxzAmNFtAx" target="_blank" style="background: var(--accent-gold); color: #000; padding: 8px 20px; border-radius: 20px; font-weight: 600;">ร่วมสนุก</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>MAKE YOUR DREAM <br>COME TRUE</h1>
+        <p>ที่นี่.. เราให้คุณเป็นมากกว่าแค่ผู้เล่น</p>
+    </header>
+
+    <section class="quote-container">
+        <div class="quote-text">ทุกความฝันของคุณ เป็นจริงได้ที่นี่</div>
+    </section>
+
+    <section class="city-info-section" id="city-info">
+        <h2>CITY INFORMATION</h2>
+        <div class="lore-box">
+            <p>ในยุคปัจจุบัน ประเทศไทยกำลังก้าวเข้าสู่ความทันสมัยอย่างรวดเร็ว เมืองใหญ่เต็มไปด้วยตึกสูง เทคโนโลยี และโอกาสทางเศรษฐกิจ ผู้คนหลั่งไหลเข้ามาเพื่อสร้างชีวิตใหม่ ท่ามกลางความเจริญที่ดูสมบูรณ์แบบนั้น…กลับมี <span class="lore-highlight">“อีกโลกหนึ่ง” ซ่อนอยู่ในเงามืด</span></p>
+            
+            <p>เมืองแห่งนี้ถูกจำลองขึ้นในโลกของ Grand Theft Auto V ผ่านระบบ <span class="lore-highlight">FiveM</span> กลายเป็นมหานครที่มีชีวิต ทุกคนมีบทบาท ทุกการกระทำมีผล และไม่มีอะไรเป็นเพียงเรื่องบังเอิญ</p>
+            
+            <p>เบื้องหน้า เมืองถูกขับเคลื่อนด้วยธุรกิจ การลงทุน และกฎหมาย แต่เบื้องหลังกลับเต็มไปด้วยการต่อรอง อำนาจ เงิน และอิทธิพลที่มองไม่เห็น สำนักงานตำรวจพยายามรักษาความสงบ แต่ภายในองค์กรเองก็เริ่มสั่นคลอน นักธุรกิจบางรายไม่ได้เติบโตมาจากความโปร่งใส ขณะที่โลกใต้ดินกำลังขยายตัวอย่างเงียบ ๆ แก๊งต่าง ๆ เริ่มเคลื่อนไหวเพื่อแย่งชิงพื้นที่และอำนาจ</p>
+            
+            <p>ในช่วงเวลานี้ อาชญากรรมเพิ่มสูงขึ้นอย่างผิดปกติ ข่าวลือเกี่ยวกับ <span class="lore-highlight">“องค์กรลับ”</span> เริ่มแพร่กระจายไปทั่วเมือง ไม่มีใครรู้ว่ามันมีอยู่จริงหรือไม่…แต่หลายเหตุการณ์กลับชี้ไปในทิศทางเดียวกัน ว่ามีบางสิ่งกำลังควบคุมสมดุลของเมืองอยู่เบื้องหลัง</p>
+            
+            <p>คุณคือหนึ่งในผู้คนของเมืองนี้ อาจเป็นเพียงพลเมืองธรรมดาที่พยายามเอาตัวรอดในโลกที่โหดร้าย อาจเป็นตำรวจที่ต้องเลือกระหว่างหน้าที่กับความจริง อาจเป็นนักธุรกิจที่พร้อมทำทุกอย่างเพื่อความสำเร็จ หรืออาจเป็นอาชญากรที่ต้องการก้าวขึ้นสู่จุดสูงสุด</p>
+            
+            <p class="lore-gold" style="text-align: center; font-size: 1.4rem;">ที่นี่…ไม่มีเส้นแบ่งที่ชัดเจนระหว่าง “คนดี” และ “คนเลว”<br>มีเพียง “การตัดสินใจ” และ “ผลลัพธ์” ที่ตามมา</p>
+            
+            <p>ทุกคำพูด ทุกการกระทำ และทุกความสัมพันธ์ จะค่อย ๆ สร้างเรื่องราวของคุณขึ้นมาเอง และในเมืองที่เต็มไปด้วยความลับนี้…<br>
+            <span class="lore-highlight" style="display: block; text-align: center; margin-top: 15px;">“บางครั้ง…ศัตรูที่อันตรายที่สุด อาจไม่ใช่คนอื่น แต่อาจเป็นตัวคุณเอง”</span></p>
+        </div>
+    </section>
+
+    <section class="dream-content">
+        <h2>ชีวิตในแบบที่คุณต้องการ</h2>
+        <p>เราเปิดพื้นที่ให้ "ความฝัน" ของคุณได้โลดแล่นอย่างอิสระ ทุกรายละเอียดถูกสร้างขึ้นเพื่อให้การ Roleplay ของคุณมีความหมายที่สุด</p>
+    </section>
+
+    <section class="citizen-extra">
+        <div class="extra-img-box">
+            <img src="screenshot.jpg" alt="Citizen Life 1">
+        </div>
+        <div class="extra-img-box">
+            <img src="image.png" alt="Citizen Life 2">
+        </div>
+        <div style="grid-column: 1 / -1; text-align: center; margin-top: 30px;">
+            <h2 style="font-size: 2.5rem; margin-bottom: 10px;">สังคมที่เน้น "คุณภาพ"</h2>
+            <p style="color: var(--text-dim);">สร้างมิตรภาพใหม่ๆ และบันทึกเรื่องราวที่น่าประทับใจไปกับเรา</p>
+        </div>
+    </section>
+
+    <section class="pathway-section">
+        <div class="grid">
+            <div class="card">
+                <div class="card-media">
+                    <video autoplay muted loop playsinline>
+                        <source src="0222(7).mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="card-body">
+                    <h3>ผู้ดูแลความสงบ</h3>
+                    <p>รักษากฎกติกาด้วยระบบเทคโนโลยีที่ล้ำสมัยที่สุด เพื่อประสิทธิภาพในการระงับเหตุ</p>
+                    <ul class="tag-list">
+                        <li>ระบบ MDT / CAD เต็มรูปแบบ</li>
+                        <li>ฐานข้อมูลทะเบียนราษฎร์ Real-time</li>
+                        <li>ยุทธวิธีระงับเหตุระดับอาชีพ</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-media">
+                    <img src="Screenshot_6.png" alt="Fire & Rescue">
+                </div>
+                <div class="card-body">
+                    <h3>กู้ชีพ & กู้ภัย</h3>
+                    <p>วีรบุรุษผู้เผชิญหน้ากับความเสี่ยงเพื่อช่วยเหลือชีวิตคนในเมืองในทุกวินาทีฉุกเฉิน,ดับเพลิงกทมอยู่ภายใต้ส่วนกลาง เเละ ถ้าหากท่านอยากเปิดมูลนิธิก็สามารถทําได้!</p>
+                    <ul class="tag-list">
+                        <li>อุปกรณ์กู้ภัยและดับเพลิงครบครัน</li>
+                        <li>ระบบการแพทย์เคลื่อนย้ายสมจริง</li>
+                        <li>ที่พึ่งสุดท้ายของประชาชน</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-media">
+                    <img src="IMG_20230224_121451.png" alt="Illegal Life">
+                </div>
+                <div class="card-body">
+                    <h3>วิถีคนจริง (Illegal)</h3>
+                    <p>ก้าวเข้าสู่ด้านมืดของเมืองที่ทุกการกระทำมีความหมายและการชิงไหวชิงพริบคือทางรอด</p>
+                    <ul class="tag-list">
+                        <li>ระบบแก็งและธุรกิจสีเทาเข้มข้น</li>
+                        <li>การปล้นและการชิงทรัพย์ที่เร้าใจ</li>
+                        <li>Risk & Reward ที่คุณต้องคุมเกม</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="final-cta">
+        <h2 style="font-size: 2.8rem; margin-bottom: 40px;">พร้อมจะเปลี่ยนฝันให้เป็นเรื่องจริงหรือยัง?</h2>
+        <a href="https://discord.gg/HxzAmNFtAx" target="_blank" class="btn-join">เริ่มการเดินทางที่ SIAM ELITE</a>
+    </section>
+
+    <footer>
+        &copy; 2026 SIAM ELITE ROLEPLAY | EXPERIENCE BEYOND IMAGINATION
+    </footer>
+
+</body>
+</html>

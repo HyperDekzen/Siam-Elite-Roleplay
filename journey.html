@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE JOURNEY - SIAM ELITE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #070707;
+            --bg-card: #111111;
+            --accent-gold: #e5c07b;
+            --text-white: #ffffff;
+            --text-dim: #999999;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { background-color: var(--bg-dark); color: var(--text-white); font-family: 'Kanit', sans-serif; overflow-x: hidden; scroll-behavior: smooth; }
+
+        nav {
+            position: fixed; top: 0; width: 100%; padding: 25px 5%;
+            display: flex; justify-content: space-between; align-items: center;
+            z-index: 1000; background: rgba(7, 7, 7, 0.95);
+            backdrop-filter: blur(10px); border-bottom: 1px solid rgba(229,192,123,0.1);
+        }
+        .logo { font-size: 1.5rem; font-weight: 600; letter-spacing: 2px; color: var(--accent-gold); text-decoration: none; }
+        .nav-links a { color: #fff; text-decoration: none; margin-left: 25px; font-size: 0.9rem; font-weight: 300; opacity: 0.8; transition: 0.3s; }
+        .nav-links a:hover, .nav-links a.active { opacity: 1; color: var(--accent-gold); }
+
+        header {
+            padding: 180px 5% 80px; text-align: center;
+            background: linear-gradient(rgba(7,7,7,0.7), rgba(7,7,7,1)), url('20230607203505_1.jpg');
+            background-size: cover; background-position: center;
+        }
+        header h1 { font-size: 4rem; color: var(--accent-gold); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 5px; }
+
+        .steps-container { padding: 80px 10%; }
+        .step-item { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 80px; margin-bottom: 150px; align-items: center; }
+        .step-item:nth-child(even) { direction: rtl; }
+        .step-item:nth-child(even) .step-text { direction: ltr; }
+        .step-img { border-radius: 20px; overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,0.7); border: 1px solid #222; }
+        .step-img img { width: 100%; display: block; transition: 0.5s; }
+
+        .step-text h2 { font-size: 3rem; margin-bottom: 25px; color: var(--accent-gold); font-weight: 500; }
+        .step-text p { font-size: 1.15rem; font-weight: 200; color: var(--text-dim); line-height: 1.8; }
+
+        /* Button Join Family */
+        .btn-discord {
+            display: inline-block; margin-top: 30px; padding: 15px 40px;
+            background: var(--accent-gold); color: #000; text-decoration: none;
+            border-radius: 50px; font-weight: 600; transition: 0.3s;
+        }
+        .btn-discord:hover { transform: scale(1.05); box-shadow: 0 0 20px rgba(229,192,123,0.4); }
+
+        .city-lore { background: var(--bg-card); padding: 100px 15%; border-top: 1px solid #222; }
+        .city-lore h2 { color: var(--accent-gold); font-size: 2.5rem; text-align: center; margin-bottom: 40px; }
+        .lore-content { text-align: left; font-weight: 200; line-height: 2; color: var(--text-dim); max-width: 900px; margin: 0 auto; }
+        .lore-highlight { color: var(--text-white); font-weight: 400; }
+
+        footer { padding: 60px; text-align: center; color: #444; border-top: 1px solid #111; }
+    </style>
+</head>
+<body>
+
+    <nav>
+            <a href="index.html" class="logo">SIAM ELITE</a>
+            <div class="nav-links">
+            <a href="index.html">หน้าหลัก</a>
+            <a href="journey.html">การเดินทาง</a>
+            <a href="staff.html">ทีมงาน</a>
+            <a href="https://discord.gg/HxzAmNFtAx" target="_blank" style="background: var(--accent-gold); color: #000; padding: 8px 20px; border-radius: 20px; font-weight: 600;">ร่วมสนุก</a>
+        </div>
+    </nav>
+
+    </nav>
+
+    <header>
+        <h1>THE JOURNEY</h1>
+        <p>ก้าวแรกสู่โลกที่คุณเป็นคนกำหนดชะตาชีวิตเอง</p>
+    </header>
+
+    <section class="steps-container">
+        <div class="step-item">
+            <div class="step-img"><img src="screenshot.jpg"></div>
+            <div class="step-text">
+                <h2>01. พบปะสร้างสังคม</h2>
+                <p>ที่นี่ไม่ใช่แค่เกม แต่มันคือสังคมคุณภาพที่คุณจะได้พบปะผู้คนหลากหลาย เริ่มต้นสร้างตัวตนในแบบที่คุณอยากเป็น</p>
+            </div>
+        </div>
+
+        <div class="step-item">
+            <div class="step-img"><img src="image.png"></div>
+            <div class="step-text">
+                <h2>02. อิสระในการใช้ชีวิต</h2>
+                <p>จะใช้ชีวิตเรียบง่ายด้วยงานสุจริต หรือเลือกเดินบนเส้นทางสีเทาที่เต็มไปด้วยความท้าทาย ทุกอย่างขึ้นอยู่กับการตัดสินใจของคุณเอง</p>
+            </div>
+        </div>
+
+        <div class="step-item">
+            <div class="step-img"><img src="scree3shot.jpg"></div>
+            <div class="step-text">
+                <h2>03. ก้าวแรกสู่ความสนุก</h2>
+                <p>เตรียมเครื่องคอมพิวเตอร์ของคุณให้พร้อม แล้วเข้ามาเป็นส่วนหนึ่งของครอบครัวเรา</p>
+                <a href="https://discord.gg/HxzAmNFtAx" target="_blank" class="btn-discord">เข้าร่วมครอบครัว</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="city-lore" id="city-info">
+        <h2>CITY INFORMATION</h2>
+        <div class="lore-content">
+            <p>ในยุคปัจจุบัน ประเทศไทยกำลังก้าวเข้าสู่ความทันสมัยอย่างรวดเร็ว... กลับมี <span class="lore-highlight">“อีกโลกหนึ่ง” ซ่อนอยู่ในเงามืด</span></p><br>
+            <p>เบื้องหน้า เมืองถูกขับเคลื่อนด้วยธุรกิจ การลงทุน และกฎหมาย แต่เบื้องหลังกลับเต็มไปด้วยการต่อรอง อำนาจ เงิน และอิทธิพลที่มองไม่เห็น...</p><br>
+            <p style="text-align: center; font-style: italic; color: var(--accent-gold);">“ที่นี่…ไม่มีเส้นแบ่งที่ชัดเจนระหว่าง ‘คนดี’ และ ‘คนเลว’ มีเพียง ‘การตัดสินใจ’ และ ‘ผลลัพธ์’ ที่ตามมา”</p>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 SIAM ELITE ROLEPLAY | มาร่วมสร้างตำนานไปพร้อมกัน
+    </footer>
+
+</body>
+</html>

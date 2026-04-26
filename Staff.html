@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STAFF TEAM - SIAM ELITE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #070707;
+            --bg-card: #0f0f0f;
+            --accent-gold: #e5c07b;
+            --text-white: #ffffff;
+            --text-dim: #999999;
+            --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { background-color: var(--bg-dark); color: var(--text-white); font-family: 'Kanit', sans-serif; overflow-x: hidden; scroll-behavior: smooth; }
+
+        nav {
+            position: fixed; top: 0; width: 100%; padding: 25px 5%;
+            display: flex; justify-content: space-between; align-items: center;
+            z-index: 1000; background: rgba(7, 7, 7, 0.95);
+            backdrop-filter: blur(10px); border-bottom: 1px solid rgba(229,192,123,0.1);
+        }
+        .logo { font-size: 1.5rem; font-weight: 600; letter-spacing: 2px; color: var(--accent-gold); text-decoration: none; }
+        .nav-links a { color: #fff; text-decoration: none; margin-left: 25px; font-size: 0.9rem; font-weight: 300; opacity: 0.8; transition: 0.3s; }
+        .nav-links a:hover, .nav-links a.active { opacity: 1; color: var(--accent-gold); }
+
+        header {
+            padding: 180px 5% 60px; text-align: center;
+            background: linear-gradient(rgba(7,7,7,0.85), rgba(7,7,7,1)), url('20230607203505_1.jpg');
+            background-size: cover; background-position: center;
+        }
+        header h1 { font-size: 3.5rem; color: var(--accent-gold); margin-bottom: 10px; letter-spacing: 5px; }
+        header p { font-weight: 200; color: var(--text-dim); letter-spacing: 2px; text-transform: uppercase; }
+
+        .staff-container { padding: 60px 10% 100px; max-width: 1400px; margin: 0 auto; }
+        .staff-group { margin-bottom: 100px; }
+        .group-title {
+            font-size: 2rem; color: var(--accent-gold); margin-bottom: 50px;
+            text-align: center; position: relative; font-weight: 500; letter-spacing: 3px;
+        }
+        .group-title::after {
+            content: ''; display: block; width: 60px; height: 1px; background: var(--accent-gold);
+            margin: 20px auto; opacity: 0.5;
+        }
+
+        .staff-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px; justify-content: center;
+        }
+
+        .staff-card {
+            background: var(--bg-card); border-radius: 12px; padding: 50px 30px;
+            text-align: center; border: 1px solid #1a1a1a; transition: var(--transition);
+            position: relative; overflow: hidden;
+            display: flex; flex-direction: column; justify-content: center;
+        }
+        .staff-card:hover {
+            transform: translateY(-5px); border-color: var(--accent-gold);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.8);
+            background: #141414;
+        }
+
+        .staff-name { font-size: 1.6rem; font-weight: 500; margin-bottom: 8px; letter-spacing: 1px; }
+        .staff-rank {
+            font-size: 0.8rem; text-transform: uppercase; letter-spacing: 3px;
+            color: var(--accent-gold); margin-bottom: 15px; font-weight: 400;
+        }
+        .staff-tag {
+            display: inline-block; padding: 4px 12px; border-radius: 4px;
+            background: rgba(229,192,123,0.1); color: var(--accent-gold);
+            font-size: 0.75rem; font-weight: 300; letter-spacing: 1px;
+        }
+
+        /* Founder Special Style */
+        .founder-card { border: 1px solid rgba(229,192,123,0.3); background: linear-gradient(145deg, #0f0f0f, #1a160f); }
+        .founder-card .staff-name { font-size: 2.2rem; }
+
+        footer { padding: 40px; text-align: center; color: #444; font-size: 0.8rem; border-top: 1px solid #111; }
+    </style>
+</head>
+<body>
+
+    <nav>
+            <a href="index.html" class="logo">SIAM ELITE</a>
+            <div class="nav-links">
+            <a href="index.html">หน้าหลัก</a>
+            <a href="journey.html">การเดินทาง</a>
+            <a href="staff.html">ทีมงาน</a>
+            <a href="https://discord.gg/HxzAmNFtAx" target="_blank" style="background: var(--accent-gold); color: #000; padding: 8px 20px; border-radius: 20px; font-weight: 600;">ร่วมสนุก</a>
+        </div>
+    </nav>
+
+    </nav>
+
+    <header>
+        <h1>STAFF TEAM</h1>
+        <p>THE FACES BEHIND SIAM ELITE</p>
+    </header>
+
+    <section class="staff-container">
+        
+        <div class="staff-group">
+            <h2 class="group-title">FOUNDER & DEVELOPER</h2>
+            <div class="staff-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 500px));">
+                <div class="staff-card founder-card">
+                    <h3 class="staff-name">JOHN MAKUTO</h3>
+                    <div class="staff-rank">SERVER OWNER / LEAD DEVELOPER</div>
+                    <div><span class="staff-tag">EXECUTIVE</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="staff-group">
+            <h2 class="group-title">ADMINISTRATION</h2>
+            <div class="staff-grid">
+                <div class="staff-card">
+                    <h3 class="staff-name">Zeno Carter</h3>
+                    <div class="staff-rank">Server Administrator</div>
+                </div>
+                <div class="staff-card">
+                    <h3 class="staff-name">Eddie Morales</h3>
+                    <div class="staff-rank">Server Administrator</div>
+                    <div><span class="staff-tag">LFM TEAM</span></div>
+                </div>
+                <div class="staff-card">
+                    <h3 class="staff-name">KYLE ASHER</h3>
+                    <div class="staff-rank">Server Administrator</div>
+                    <div><span class="staff-tag">LFM TEAM</span></div>
+                </div>
+                <div class="staff-card">
+                    <h3 class="staff-name">HAGGER</h3>
+                    <div class="staff-rank">Server Administrator</div>
+                    <div><span class="staff-tag">IFM TEAM</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="staff-group">
+            <h2 class="group-title">STAFF TEAM</h2>
+            <div class="staff-grid">
+                <div class="staff-card">
+                    <h3 class="staff-name">Hanuman</h3>
+                    <div class="staff-rank">Server Staff</div>
+                    <div><span class="staff-tag">STAFF EVENT</span></div>
+                </div>
+                <div class="staff-card">
+                    <h3 class="staff-name">LuneMynd</h3>
+                    <div class="staff-rank">Server Staff</div>
+                    <div><span class="staff-tag">Bussiness And Property</span></div>
+                </div>
+                <div class="staff-card">
+                    <h3 class="staff-name">Nitrous Oxide</h3>
+                    <div class="staff-rank">Server Staff</div>
+                    <div><span class="staff-tag">Bussiness And Property</span></div>
+                </div>
+                <div class="staff-card">
+                    <h3 class="staff-name">Valax</h3>
+                    <div class="staff-rank">Server Staff</div>
+                </div>
+                <div class="staff-card">
+                    <h3 class="staff-name">Delson</h3>
+                    <div class="staff-rank">Server Staff</div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        &copy; 2026 SIAM ELITE ROLEPLAY | MANAGEMENT TEAM
+    </footer>
+
+</body>
+</html>
